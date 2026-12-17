@@ -26,6 +26,11 @@
       <stop offset="0" stop-color="#FFFDF3"/>
       <stop offset=".6" stop-color="#FFF3C9"/>
       <stop offset="1" stop-color="#FFF3C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8A84A"/>
+      <stop offset=".6" stop-color="#F4CD7F"/>
+      <stop offset="1" stop-color="#F9E69C"/>
     </linearGradient>
     <clipPath id="card"><rect width="1200" height="380" rx="28"/></clipPath>
     <g id="flower">
@@ -63,6 +68,13 @@
         <path d="M158,83 l8,0 l-4,8 l6,0 l-5,9 l6,0 l-6,11 l-4,0 l4,-8 l-6,0 l5,-9 l-6,0 Z"/>
       </g>
     </g>
+
+    <!-- fox tail swishing from the corner -->
+    <g transform="translate(1120,400)"><g class="tail">
+      <path d="M0,0 C-50,-20 -80,-90 -60,-160 C-50,-195 -20,-225 10,-235 C0,-215 5,-200 20,-195 C10,-180 18,-165 32,-162 C25,-145 32,-130 45,-128 C40,-100 45,-60 40,-30 C35,-10 20,0 0,0 Z" fill="url(#fur)" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-60,-160 C-50,-195 -20,-225 10,-235 C0,-215 5,-200 20,-195 C10,-180 18,-165 32,-162 C25,-145 32,-130 45,-128 C10,-140 -30,-140 -60,-160 Z" fill="#FFFFFF" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-30,-60 C-28,-90 -20,-110 -8,-125 M5,-50 C8,-80 14,-100 22,-112" fill="none" stroke="#D99A44" stroke-width="3" stroke-linecap="round"/>
+    </g></g>
 
     <!-- name -->
     <g transform="translate(78,0)">
