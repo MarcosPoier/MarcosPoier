@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/electronics-power%20%26%20measurement-D8443A?style=flat-square&labelColor=8F5136" alt="electronics">
   <img src="https://img.shields.io/badge/os-Fedora%20Linux-E8B25A?style=flat-square&labelColor=8F5136" alt="Fedora Linux">
+  <a href="https://marcospoier.github.io"><img src="https://img.shields.io/badge/website-marcospoier.github.io-D8443A?style=flat-square&labelColor=8F5136" alt="website: marcospoier.github.io"></a>
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%">
