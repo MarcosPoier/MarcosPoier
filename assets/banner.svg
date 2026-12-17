@@ -7,8 +7,7 @@
       90%  { opacity: 1; }
       100% { transform: translate(-140px, 460px) rotate(540deg); opacity: 0; }
     }
-    .tail { animation: swish 4s ease-in-out infinite; transform-origin: 0 0; transform-box: view-box; }
-    @keyframes swish { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(4deg); } }
+    
     .ears { animation: peek 6s ease-in-out infinite; }
     @keyframes peek { 0%,70%,100% { transform: translateY(0); } 78% { transform: translateY(-10px); } 86% { transform: translateY(0); } }
     .ear-l { animation: twitch 6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
