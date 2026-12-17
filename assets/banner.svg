@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Hi, I'm Marcos">
+  <style>
+    .petal { animation: fall linear infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes fall {
+      0%   { transform: translate(0, -60px) rotate(0deg); opacity: 0; }
+      10%  { opacity: 1; }
+      90%  { opacity: 1; }
+      100% { transform: translate(-140px, 460px) rotate(540deg); opacity: 0; }
+    }
+    .tail { animation: swish 4s ease-in-out infinite; transform-origin: 0 0; transform-box: view-box; }
+    @keyframes swish { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(4deg); } }
+    .ears { animation: peek 6s ease-in-out infinite; }
+    @keyframes peek { 0%,70%,100% { transform: translateY(0); } 78% { transform: translateY(-10px); } 86% { transform: translateY(0); } }
+    .ear-l { animation: twitch 6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    @keyframes twitch { 0%,88%,100% { transform: rotate(0); } 91% { transform: rotate(-12deg); } 94% { transform: rotate(0); } }
+    .glow { animation: pulse 5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: .85; } }
+    text { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E6"/>
+      <stop offset=".55" stop-color="#F9E69C"/>
+      <stop offset="1" stop-color="#F4CD7F"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFFDF3"/>
+      <stop offset=".6" stop-color="#FFF3C9"/>
+      <stop offset="1" stop-color="#FFF3C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8A84A"/>
+      <stop offset=".6" stop-color="#F4CD7F"/>
+      <stop offset="1" stop-color="#F9E69C"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="380" rx="28"/></clipPath>
+    <g id="flower">
+      <circle r="9" cy="-11" fill="#D8443A"/><circle r="9" cx="10.5" cy="-3.4" fill="#D8443A"/>
+      <circle r="9" cx="6.5" cy="8.9" fill="#D8443A"/><circle r="9" cx="-6.5" cy="8.9" fill="#D8443A"/>
+      <circle r="9" cx="-10.5" cy="-3.4" fill="#D8443A"/>
+      <circle r="7" fill="#F6B8B0"/><circle r="2.2" fill="#D8443A"/>
+    </g>
+    <path id="p" d="M0,-7 C5,-5 6,3 0,7 C-6,3 -5,-5 0,-7 Z"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#sky)"/>
+    <circle class="glow" cx="780" cy="150" r="170" fill="url(#sun)"/>
+
+    <!-- hills -->
+    <path d="M0,300 C180,250 330,280 470,262 C640,240 760,290 930,258 C1050,236 1130,250 1200,240 L1200,380 L0,380 Z" fill="#F0B75E" opacity=".55"/>
+    <path d="M0,340 C200,300 380,330 560,312 C760,292 900,330 1200,300 L1200,380 L0,380 Z" fill="#E8A84A" opacity=".8"/>
+
+    <!-- torii gate -->
+    <g transform="translate(660,120)">
+      <path d="M-40,6 C40,-6 200,-6 280,6 L284,-14 C200,-26 40,-26 -44,-14 Z" fill="#5A321A"/>
+      <rect x="-22" y="8" width="264" height="16" rx="2" fill="#D8443A"/>
+      <rect x="-14" y="44" width="248" height="13" fill="#D8443A"/>
+      <rect x="111" y="24" width="18" height="20" fill="#D8443A"/>
+      <rect x="18" y="24" width="20" height="196" fill="#D8443A"/>
+      <rect x="202" y="24" width="20" height="196" fill="#D8443A"/>
+      <rect x="14" y="200" width="28" height="22" rx="2" fill="#5A321A"/>
+      <rect x="198" y="200" width="28" height="22" rx="2" fill="#5A321A"/>
+      <!-- rope + paper streamers -->
+      <path d="M38,74 Q120,92 202,74" fill="none" stroke="#C99A5B" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#FFFFFF" stroke="#E2D6C2" stroke-width="1">
+        <path d="M78,83 l8,0 l-4,8 l6,0 l-5,9 l6,0 l-6,11 l-4,0 l4,-8 l-6,0 l5,-9 l-6,0 Z"/>
+        <path d="M118,87 l8,0 l-4,8 l6,0 l-5,9 l6,0 l-6,11 l-4,0 l4,-8 l-6,0 l5,-9 l-6,0 Z"/>
+        <path d="M158,83 l8,0 l-4,8 l6,0 l-5,9 l6,0 l-6,11 l-4,0 l4,-8 l-6,0 l5,-9 l-6,0 Z"/>
+      </g>
+    </g>
+
+    <!-- fox tail swishing from the corner -->
+    <g transform="translate(1120,400)"><g class="tail">
+      <path d="M0,0 C-50,-20 -80,-90 -60,-160 C-50,-195 -20,-225 10,-235 C0,-215 5,-200 20,-195 C10,-180 18,-165 32,-162 C25,-145 32,-130 45,-128 C40,-100 45,-60 40,-30 C35,-10 20,0 0,0 Z" fill="url(#fur)" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-60,-160 C-50,-195 -20,-225 10,-235 C0,-215 5,-200 20,-195 C10,-180 18,-165 32,-162 C25,-145 32,-130 45,-128 C10,-140 -30,-140 -60,-160 Z" fill="#FFFFFF" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-30,-60 C-28,-90 -20,-110 -8,-125 M5,-50 C8,-80 14,-100 22,-112" fill="none" stroke="#D99A44" stroke-width="3" stroke-linecap="round"/>
+    </g></g>
+
+    <!-- name -->
+    <g transform="translate(78,0)">
+      <text x="0" y="128" font-size="26" font-weight="600" fill="#8F5136" letter-spacing="2">HI, I'M</text>
+      <text x="-4" y="205" font-size="88" font-weight="800" fill="#5A321A" letter-spacing="-1">Marcos</text>
+      <use href="#flower" x="318" y="150"/>
+      <text x="0" y="256" font-size="30" font-weight="500" fill="#8F5136">electronics · embedded · tinkering</text>
+    </g>
+
+    <!-- ears peeking over the hill -->
+    <g transform="translate(470,345)"><g class="ears">
+      <g class="ear-l"><path d="M0,0 L18,-58 C30,-50 44,-30 48,0 Z" fill="#F4CD7F" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M14,-4 L20,-40 C28,-32 34,-20 36,-4 Z" fill="#FFFFFF"/></g>
+      <g><path d="M70,0 C74,-30 88,-50 100,-58 L118,0 Z" fill="#F4CD7F" stroke="#8F5136" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M82,-4 C84,-20 90,-32 98,-40 L104,-4 Z" fill="#FFFFFF"/></g>
+    </g></g>
+    <path d="M410,352 C470,336 550,336 610,350 L610,380 L410,380 Z" fill="#E8A84A"/>
+
+    <!-- falling petals -->
+    <g fill="#D8443A">
+      <use class="petal" href="#p" x="140" y="0"  style="animation-duration:9s;animation-delay:-1s"/>
+      <use class="petal" href="#p" x="380" y="0"  style="animation-duration:11s;animation-delay:-6s" fill="#F6B8B0"/>
+      <use class="petal" href="#p" x="560" y="0"  style="animation-duration:8s;animation-delay:-3s"/>
+      <use class="petal" href="#p" x="700" y="0"  style="animation-duration:12s;animation-delay:-8s" fill="#F6B8B0"/>
+      <use class="petal" href="#p" x="860" y="0"  style="animation-duration:10s;animation-delay:-2s"/>
+      <use class="petal" href="#p" x="1010" y="0" style="animation-duration:9.5s;animation-delay:-5s" fill="#F6B8B0"/>
+      <use class="petal" href="#p" x="1150" y="0" style="animation-duration:13s;animation-delay:-10s"/>
+      <use class="petal" href="#p" x="260" y="0"  style="animation-duration:14s;animation-delay:-12s" fill="#F6B8B0"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="1196" height="376" rx="27" fill="none" stroke="#8F5136" stroke-width="4"/>
+</svg>
