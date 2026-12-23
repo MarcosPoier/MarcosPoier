@@ -24,7 +24,7 @@
 
 | Project | What it is |
 | --- | --- |
-| **Four-layer battery and Ethernet board** (client work, files not public) | Runs from one to four lead-acid batteries or a 2S Li-ion pack, with charger, 5 V and 12 V supplies, Ethernet, RS-485, USB and relay outputs. Designed in EasyEDA Pro |
+| **Four-layer battery and Ethernet board** (client work, files not public) | Runs from one to four lead-acid batteries or a 2S Li-ion pack, with charger, 5 V and 12 V supplies, Ethernet, RS-485, USB and relay outputs. I drew the power-path schematic and most of the PCB layout in EasyEDA Pro; another engineer designed the microcontroller section |
 | [**tds340a-usb-interface**](https://github.com/MarcosPoier/tds340a-usb-interface) | Isolated USB interface board for a Tektronix TDS 340A oscilloscope (KiCad, prototype) |
 | [**ut61eplus-logger**](https://github.com/MarcosPoier/ut61eplus-logger) | GUI to log data from a UNI-T UT61E+ multimeter (D-09A cable) on Linux |
 
