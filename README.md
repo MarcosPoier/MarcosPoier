@@ -12,9 +12,11 @@
 
 ### 🦊 About me
 
-- I build and repair electronics: power supplies, sensors and test gear.
+- I design PCBs in KiCad and EasyEDA Pro, from schematic to layout, including four-layer boards.
+- I repair industrial electronics at component level: variable frequency drives, soft starters, servo drives and power supplies.
 - I like tools that make the bench easier, like loggers for my multimeter.
-- Currently working on: _your current project here_
+- Currently working on: USB control for my Tektronix TDS 340A oscilloscope.
+- Open to remote PCB design and schematic review work: [LinkedIn](https://www.linkedin.com/in/marcos-poier/)
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -22,6 +24,7 @@
 
 | Project | What it is |
 | --- | --- |
+| [**tds340a-usb-interface**](https://github.com/MarcosPoier/tds340a-usb-interface) | Isolated USB interface board for a Tektronix TDS 340A oscilloscope (KiCad, prototype) |
 | [**ut61eplus-logger**](https://github.com/MarcosPoier/ut61eplus-logger) | GUI to log data from a UNI-T UT61E+ multimeter (D-09A cable) on Linux |
 
 <img src="assets/divider.svg" alt="" width="100%">
