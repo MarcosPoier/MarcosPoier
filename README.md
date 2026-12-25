@@ -1,45 +1,27 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Marcos" width="100%">
-</p>
+<a href="https://marcospoier.github.io/"><img src="assets/invitation.webp" width="100%" alt="A paper airplane for you at a seaside station. Visit my personal site."></a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/electronics-power%20%26%20measurement-D8443A?style=flat-square&labelColor=8F5136" alt="electronics">
-  <img src="https://img.shields.io/badge/os-Fedora%20Linux-E8B25A?style=flat-square&labelColor=8F5136" alt="Fedora Linux">
-  <a href="https://marcospoier.github.io"><img src="https://img.shields.io/badge/website-marcospoier.github.io-D8443A?style=flat-square&labelColor=8F5136" alt="website: marcospoier.github.io"></a>
-</p>
+# Hi, I’m Marcos!
 
-<img src="assets/divider.svg" alt="" width="100%">
+I design circuit boards and repair industrial electronics. I also build tools for my workbench.
 
-### 🦊 About me
+[My website](https://marcospoier.github.io/) · [LinkedIn](https://www.linkedin.com/in/marcos-poier/) · [All repositories](https://github.com/MarcosPoier?tab=repositories)
+
+### About me
 
 - I design PCBs in KiCad and EasyEDA Pro, from schematic to layout, including four-layer boards.
-- I repair industrial electronics at component level: variable frequency drives, soft starters, servo drives and power supplies.
-- I like tools that make the bench easier, like loggers for my multimeter.
-- Currently working on: USB control for my Tektronix TDS 340A oscilloscope.
-- Open to remote PCB design and schematic review work: [LinkedIn](https://www.linkedin.com/in/marcos-poier/)
+- I repair industrial electronics at the component level, including variable frequency drives, soft starters, servo drives and power supplies.
+- I use Fedora Linux at the bench.
+- I’m working on USB control for my Tektronix TDS 340A oscilloscope.
+- Open to remote PCB design and schematic review work. [Find me on LinkedIn](https://www.linkedin.com/in/marcos-poier/)
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-### 🏮 Projects
+### Projects
 
 | Project | What it is |
 | --- | --- |
-| **Four-layer battery and Ethernet board** (client work, files not public) | Runs from one to four lead-acid batteries or a 2S Li-ion pack, with charger, 5 V and 12 V supplies, Ethernet, RS-485, USB and relay outputs. I drew the power-path schematic and most of the PCB layout in EasyEDA Pro; another engineer designed the microcontroller section |
-| [**tds340a-usb-interface**](https://github.com/MarcosPoier/tds340a-usb-interface) | Isolated USB interface board for a Tektronix TDS 340A oscilloscope (KiCad, prototype) |
-| [**ut61eplus-logger**](https://github.com/MarcosPoier/ut61eplus-logger) | GUI to log data from a UNI-T UT61E+ multimeter (D-09A cable) on Linux |
+| **Four-layer battery and Ethernet board** (client work, files not public) | Runs from one to four lead-acid batteries or a 2S Li-ion pack, with charger, 5 V and 12 V supplies, Ethernet, RS-485, USB and relay outputs. I drew the power-path schematic and most of the PCB layout in EasyEDA Pro. Another engineer designed the microcontroller section. |
+| [**tds340a-usb-interface**](https://github.com/MarcosPoier/tds340a-usb-interface) | Isolated USB interface board for a Tektronix TDS 340A oscilloscope (KiCad, prototype, still to be built and tested) |
+| [**ut61eplus-logger**](https://github.com/MarcosPoier/ut61eplus-logger) | Linux app to graph and log readings from a UNI-T UT61E+ multimeter over a UT-D09A USB cable |
 
-<img src="assets/divider.svg" alt="" width="100%">
+### Tools I use
 
-### 🔧 Tools I use
-
-<p>
-  <img src="https://img.shields.io/badge/Python-E8B25A?style=for-the-badge&logo=python&logoColor=5A321A" alt="Python">
-  <img src="https://img.shields.io/badge/KiCad-E8B25A?style=for-the-badge&logo=kicad&logoColor=5A321A" alt="KiCad">
-  <img src="https://img.shields.io/badge/EasyEDA-E8B25A?style=for-the-badge&logoColor=5A321A" alt="EasyEDA">
-  <img src="https://img.shields.io/badge/LTspice-E8B25A?style=for-the-badge&logoColor=5A321A" alt="LTspice">
-  <img src="https://img.shields.io/badge/Linux-E8B25A?style=for-the-badge&logo=linux&logoColor=5A321A" alt="Linux">
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
-</p>
+KiCad · EasyEDA Pro · LTspice · Python · Linux
