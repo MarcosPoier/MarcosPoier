@@ -26,6 +26,7 @@ I design circuit boards and repair industrial electronics. I also build tools fo
 
 - **PCB design and circuit simulation** — KiCad · EasyEDA Pro · Saturn PCB Toolkit · LTspice
 - **Mechanical design** — FreeCAD
+- **3D printing** — UltiMaker Cura
 - **Speaker enclosure design** — WinISD
 - **AI assistants** — ChatGPT · Claude
 - **Operating system** — Fedora Linux
