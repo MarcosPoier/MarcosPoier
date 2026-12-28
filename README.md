@@ -7,9 +7,9 @@
 </a>
 
 <p align="center">
-  <strong>Visit my site</strong> &nbsp;
-  <a href="https://marcospoier.github.io/?theme=light"><img align="middle" width="150" src="assets/light.svg" alt="Open my site in light mode"></a>
-  <a href="https://marcospoier.github.io/?theme=dark"><img align="middle" width="150" src="assets/dark.svg" alt="Open my site in dark mode"></a>
+  <strong>Visit my site</strong><br>
+  <a href="https://marcospoier.github.io/?theme=light"><img align="middle" width="136" src="assets/light.svg" alt="Open my site in light mode"></a>
+  <a href="https://marcospoier.github.io/?theme=dark"><img align="middle" width="136" src="assets/dark.svg" alt="Open my site in dark mode"></a>
 </p>
 
 # Hi, I’m Marcos!
