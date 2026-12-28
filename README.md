@@ -1,22 +1,10 @@
-<a href="https://marcospoier.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/invitation-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/invitation.webp">
-    <img src="assets/invitation.webp" width="100%" alt="A paper airplane for you at a seaside station. Visit my personal site.">
-  </picture>
-</a>
-
-<p align="center">
-  <strong>Visit my site</strong><br>
-  <a href="https://marcospoier.github.io/?theme=light"><img align="middle" width="136" src="assets/light.svg" alt="Open my site in light mode"></a>
-  <a href="https://marcospoier.github.io/?theme=dark"><img align="middle" width="136" src="assets/dark.svg" alt="Open my site in dark mode"></a>
-</p>
+<a href="https://marcospoier.github.io/"><img src="assets/invitation.webp" width="100%" alt="A paper airplane for you at a seaside station. Visit my personal site."></a>
 
 # Hi, I’m Marcos!
 
 I design circuit boards and repair industrial electronics. I also build tools for my workbench.
 
-[LinkedIn](https://www.linkedin.com/in/marcos-poier/) · [All repositories](https://github.com/MarcosPoier?tab=repositories) · [Change GitHub theme](https://github.com/settings/appearance)
+[My website](https://marcospoier.github.io/) · [LinkedIn](https://www.linkedin.com/in/marcos-poier/) · [All repositories](https://github.com/MarcosPoier?tab=repositories)
 
 ### About me
 
